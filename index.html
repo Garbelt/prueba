@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Test VLC TVArg</title>
+
+<style>
+
+body {
+    background:#111;
+    color:white;
+    font-family:Arial;
+    display:flex;
+    height:100vh;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+button {
+    font-size:24px;
+    padding:20px 40px;
+    border-radius:12px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h1>Test VLC</h1>
+
+
+<button onclick="abrirHistory()">
+▶ Reproducir History
+</button>
+
+
+
+<script>
+
+
+function abrirHistory(){
+
+    let url = "http://181.224.200.5:2277/play/a02b/index.m3u8";
+
+
+    if(window.AndroidTVArg){
+
+        AndroidTVArg.abrirVLC(url);
+
+    }else{
+
+        alert("Puente AndroidTVArg no disponible");
+
+    }
+
+}
+
+
+</script>
+
+
+</body>
+</html>
